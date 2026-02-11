@@ -1,7 +1,7 @@
 
 function yesClicked() {
   document.getElementById("response").textContent =
-    "YAYYYYY!!! SHE said YES 💖🎉";
+    "YAYYYYY!!! My bubi said YES 💝🎉";
   startConfetti();
 }
 
